@@ -15,6 +15,6 @@ permissions: {}
 
 jobs:
   build:
-  permissions:
-    contents: read
+    permissions:
+      contents: read
     uses: ./.github/workflows/_build.yml
